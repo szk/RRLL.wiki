@@ -1,0 +1,5 @@
+# RudeRogueLikeLike
+
+## Structure
+
+## Coding Style
