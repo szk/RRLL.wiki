@@ -1,1 +1,1 @@
-RRLL - MIT License, Copyright (c) 2015 Tatsuhiko Suzuki
+[RudeRogueLikeLike](https://github.com/szk/RRLL/) - [MIT License](http://opensource.org/licenses/MIT), Copyright (c) 2015 Tatsuhiko Suzuki
